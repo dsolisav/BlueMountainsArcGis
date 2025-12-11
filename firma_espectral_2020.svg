@@ -1,0 +1,140 @@
+<?xml version = "1.0" standalone = "no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+
+<svg xmlns="http://www.w3.org/2000/svg" width="788" height="220" style="box-sizing: inherit; font-family: Calibri;">
+  <rect id="backgroundRect" width="788" height="220" x="0" y="0" fill="rgb(255,255,255)" fill-opacity="1" style="box-sizing: inherit;" />
+  <defs style="box-sizing: inherit;" />
+  <clipPath id="chartRect509223" style="box-sizing: inherit;">
+    <rect x="-1" y="-1" width="790" height="222" style="box-sizing: inherit;" />
+  </clipPath>
+  <g class="wj-header" style="box-sizing: inherit; background: rgb(238, 238, 238); color: rgb(68, 68, 68); font-weight: 700;" clip-path="url(#chartRect509223)">
+    <text x="314.3" y="21.6" fill="rgb(68,68,68)" class="wj-title" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 16pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">Spectral Profile 2</text>
+  </g>
+  <g class="wj-footer" style="box-sizing: inherit;" clip-path="url(#chartRect509223)" />
+  <clipPath id="legRect939250" style="box-sizing: inherit;">
+    <rect x="709" y="58" width="80" height="130" style="box-sizing: inherit;" />
+  </clipPath>
+  <g class="wj-legend" style="box-sizing: inherit;" clip-path="url(#legRect939250)">
+    <g style="box-sizing: inherit;">
+      <line stroke="rgb(76,230,0)" stroke-width="1" x1="714.4" x2="724.4" y1="72.0" y2="72.0" stroke-opacity="25" style="box-sizing: inherit;" />
+      <text x="728.4" y="77.6" class="wj-label" fill="rgb(68,68,68)" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">Profile_3</text>
+    </g>
+    <g style="box-sizing: inherit;">
+      <line stroke="rgb(56,168,0)" stroke-width="1" x1="714.4" x2="724.4" y1="97.6" y2="97.6" stroke-opacity="25" style="box-sizing: inherit;" />
+      <text x="728.4" y="103.2" class="wj-label" fill="rgb(68,68,68)" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">Profile_4</text>
+    </g>
+    <g style="box-sizing: inherit;">
+      <line stroke="rgb(255,0,0)" stroke-width="1" x1="714.4" x2="724.4" y1="123.2" y2="123.2" stroke-opacity="25" style="box-sizing: inherit;" />
+      <text x="728.4" y="128.8" class="wj-label" fill="rgb(68,68,68)" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">Profile_5</text>
+    </g>
+    <g style="box-sizing: inherit;">
+      <line stroke="rgb(255,170,0)" stroke-width="1" x1="714.4" x2="724.4" y1="148.8" y2="148.8" stroke-opacity="25" style="box-sizing: inherit;" />
+      <text x="728.4" y="154.4" class="wj-label" fill="rgb(68,68,68)" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">Profile_7</text>
+    </g>
+    <g style="box-sizing: inherit;">
+      <line stroke="rgb(168,112,0)" stroke-width="1" x1="714.4" x2="724.4" y1="174.4" y2="174.4" stroke-opacity="25" style="box-sizing: inherit;" />
+      <text x="728.4" y="180.0" class="wj-label" fill="rgb(68,68,68)" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">Profile_8</text>
+    </g>
+  </g>
+  <g class="wj-plot-area" style="box-sizing: inherit;">
+    <rect fill="#000000" stroke-width="1" x="68.5" y="44.0" width="599.9" height="67.0" fill-opacity="0" style="box-sizing: inherit;" />
+  </g>
+  <g class="wj-axis-x" style="box-sizing: inherit;" clip-path="url(#chartRect509223)">
+    <g transform="rotate(-45.0,49.8,151.2)" style="box-sizing: inherit;">
+      <text x="5.7" y="156.8" fill="rgb(68,68,68)" class="wj-label" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">compo2020c1</text>
+    </g>
+    <line stroke="#666" stroke-width="1" x1="87.3" x2="87.3" y1="111.0" y2="115.0" class="wj-tick" style="box-sizing: inherit; stroke: rgb(170, 170, 170); stroke-width: 1px;" />
+    <g transform="rotate(-45.0,87.3,151.3)" style="box-sizing: inherit;">
+      <text x="43.0" y="156.8" fill="rgb(68,68,68)" class="wj-label" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">compo2020c2</text>
+    </g>
+    <line stroke="#666" stroke-width="1" x1="124.8" x2="124.8" y1="111.0" y2="115.0" class="wj-tick" style="box-sizing: inherit; stroke: rgb(170, 170, 170); stroke-width: 1px;" />
+    <g transform="rotate(-45.0,124.7,151.3)" style="box-sizing: inherit;">
+      <text x="80.5" y="156.8" fill="rgb(68,68,68)" class="wj-label" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">compo2020c3</text>
+    </g>
+    <line stroke="#666" stroke-width="1" x1="162.2" x2="162.2" y1="111.0" y2="115.0" class="wj-tick" style="box-sizing: inherit; stroke: rgb(170, 170, 170); stroke-width: 1px;" />
+    <g transform="rotate(-45.0,162.2,151.3)" style="box-sizing: inherit;">
+      <text x="118.0" y="156.8" fill="rgb(68,68,68)" class="wj-label" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">compo2020c4</text>
+    </g>
+    <line stroke="#666" stroke-width="1" x1="199.7" x2="199.7" y1="111.0" y2="115.0" class="wj-tick" style="box-sizing: inherit; stroke: rgb(170, 170, 170); stroke-width: 1px;" />
+    <g transform="rotate(-45.0,199.7,151.3)" style="box-sizing: inherit;">
+      <text x="155.5" y="156.8" fill="rgb(68,68,68)" class="wj-label" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">compo2020c5</text>
+    </g>
+    <line stroke="#666" stroke-width="1" x1="237.2" x2="237.2" y1="111.0" y2="115.0" class="wj-tick" style="box-sizing: inherit; stroke: rgb(170, 170, 170); stroke-width: 1px;" />
+    <g transform="rotate(-45.0,237.2,151.3)" style="box-sizing: inherit;">
+      <text x="193.0" y="156.8" fill="rgb(68,68,68)" class="wj-label" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">compo2020c6</text>
+    </g>
+    <line stroke="#666" stroke-width="1" x1="274.7" x2="274.7" y1="111.0" y2="115.0" class="wj-tick" style="box-sizing: inherit; stroke: rgb(170, 170, 170); stroke-width: 1px;" />
+    <g transform="rotate(-45.0,274.7,151.3)" style="box-sizing: inherit;">
+      <text x="230.5" y="156.8" fill="rgb(68,68,68)" class="wj-label" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">compo2020c7</text>
+    </g>
+    <line stroke="#666" stroke-width="1" x1="312.2" x2="312.2" y1="111.0" y2="115.0" class="wj-tick" style="box-sizing: inherit; stroke: rgb(170, 170, 170); stroke-width: 1px;" />
+    <g transform="rotate(-45.0,312.2,151.3)" style="box-sizing: inherit;">
+      <text x="268.0" y="156.8" fill="rgb(68,68,68)" class="wj-label" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">compo2020c8</text>
+    </g>
+    <line stroke="#666" stroke-width="1" x1="349.7" x2="349.7" y1="111.0" y2="115.0" class="wj-tick" style="box-sizing: inherit; stroke: rgb(170, 170, 170); stroke-width: 1px;" />
+    <g transform="rotate(-45.0,349.7,151.3)" style="box-sizing: inherit;">
+      <text x="305.5" y="156.8" fill="rgb(68,68,68)" class="wj-label" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">compo2020c9</text>
+    </g>
+    <line stroke="#666" stroke-width="1" x1="387.2" x2="387.2" y1="111.0" y2="115.0" class="wj-tick" style="box-sizing: inherit; stroke: rgb(170, 170, 170); stroke-width: 1px;" />
+    <g transform="rotate(-45.0,382.6,155.8)" style="box-sizing: inherit;">
+      <text x="331.9" y="161.5" fill="rgb(68,68,68)" class="wj-label trimmed-label" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">compo2020c1...</text>
+    </g>
+    <line stroke="#666" stroke-width="1" x1="424.7" x2="424.7" y1="111.0" y2="115.0" class="wj-tick" style="box-sizing: inherit; stroke: rgb(170, 170, 170); stroke-width: 1px;" />
+    <g transform="rotate(-45.0,420.1,155.8)" style="box-sizing: inherit;">
+      <text x="369.4" y="161.5" fill="rgb(68,68,68)" class="wj-label trimmed-label" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">compo2020c1...</text>
+    </g>
+    <line stroke="#666" stroke-width="1" x1="462.2" x2="462.2" y1="111.0" y2="115.0" class="wj-tick" style="box-sizing: inherit; stroke: rgb(170, 170, 170); stroke-width: 1px;" />
+    <g transform="rotate(-45.0,457.6,155.8)" style="box-sizing: inherit;">
+      <text x="406.9" y="161.5" fill="rgb(68,68,68)" class="wj-label trimmed-label" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">compo2020c1...</text>
+    </g>
+    <line stroke="#666" stroke-width="1" x1="499.7" x2="499.7" y1="111.0" y2="115.0" class="wj-tick" style="box-sizing: inherit; stroke: rgb(170, 170, 170); stroke-width: 1px;" />
+    <g transform="rotate(-45.0,495.1,155.8)" style="box-sizing: inherit;">
+      <text x="444.4" y="161.5" fill="rgb(68,68,68)" class="wj-label trimmed-label" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">compo2020c1...</text>
+    </g>
+    <line stroke="#666" stroke-width="1" x1="537.2" x2="537.2" y1="111.0" y2="115.0" class="wj-tick" style="box-sizing: inherit; stroke: rgb(170, 170, 170); stroke-width: 1px;" />
+    <g transform="rotate(-45.0,532.6,155.8)" style="box-sizing: inherit;">
+      <text x="481.9" y="161.5" fill="rgb(68,68,68)" class="wj-label trimmed-label" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">compo2020c1...</text>
+    </g>
+    <line stroke="#666" stroke-width="1" x1="574.6" x2="574.6" y1="111.0" y2="115.0" class="wj-tick" style="box-sizing: inherit; stroke: rgb(170, 170, 170); stroke-width: 1px;" />
+    <g transform="rotate(-45.0,570.1,155.8)" style="box-sizing: inherit;">
+      <text x="519.4" y="161.5" fill="rgb(68,68,68)" class="wj-label trimmed-label" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">compo2020c1...</text>
+    </g>
+    <line stroke="#666" stroke-width="1" x1="612.1" x2="612.1" y1="111.0" y2="115.0" class="wj-tick" style="box-sizing: inherit; stroke: rgb(170, 170, 170); stroke-width: 1px;" />
+    <g transform="rotate(-45.0,607.6,155.8)" style="box-sizing: inherit;">
+      <text x="556.9" y="161.5" fill="rgb(68,68,68)" class="wj-label trimmed-label" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 10.8pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">compo2020c1...</text>
+    </g>
+    <line stroke="#666" stroke-width="1" x1="649.6" x2="649.6" y1="111.0" y2="115.0" class="wj-tick" style="box-sizing: inherit; stroke: rgb(170, 170, 170); stroke-width: 1px;" />
+    <line stroke="rgb(170,170,170)" stroke-width="1px" x1="68.5" x2="668.4" y1="111.0" y2="111.0" class="wj-line" stroke-opacity="1" stroke-dasharray="none" style="box-sizing: inherit; stroke: rgb(170, 170, 170); stroke-opacity: 1; stroke-width: 1px; stroke-dasharray: none;" />
+    <text x="330.7" y="215" fill="rgb(68,68,68)" class="wj-title" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 12pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">Band Name</text>
+  </g>
+  <g class="wj-axis-y" style="box-sizing: inherit;" clip-path="url(#chartRect509223)">
+    <g transform="rotate(-90.0,9.6,77.5)" style="box-sizing: inherit;">
+      <text x="-10.5" y="83.9" fill="rgb(68,68,68)" class="wj-title" fill-opacity="1" style="box-sizing: inherit; cursor: default; font-size: 12pt; font-family: Tahoma; font-style: normal; font-weight: normal; fill: rgb(68, 68, 68); fill-opacity: 1;">Value</text>
+    </g>
+    <line stroke="rgb(170,170,170)" x1="68.5" x2="68.5" y1="44.0" y2="111.0" class="wj-line" stroke-width="1px" stroke-opacity="0" stroke-dasharray="none" style="box-sizing: inherit; stroke: rgba(170, 170, 170, 0); stroke-opacity: 0; stroke-width: 1px; stroke-dasharray: none;" />
+  </g>
+  <g class="wj-series-group" style="box-sizing: inherit;">
+    <g style="box-sizing: inherit;">
+      <polyline stroke="rgb(76,230,0)" stroke-width="2" fill="none" points="87.3,95.6 124.8,99.2 162.2,100.6 199.7,104.1 237.2,99.4 274.7,80.0 312.2,72.2 349.7,73.0 387.2,68.1 424.7,99.7 462.2,111.0 499.7,94.4 537.2,104.4 574.6,83.6 612.1,71.6 649.6,77.3 " clip-path="url(#plotRect401526)" stroke-opacity="25" style="box-sizing: inherit;" />
+    </g>
+    <g style="box-sizing: inherit;">
+      <polyline stroke="rgb(56,168,0)" stroke-width="2" fill="none" points="87.3,94.8 124.8,98.6 162.2,100.9 199.7,102.9 237.2,99.9 274.7,92.5 312.2,89.2 349.7,89.8 387.2,85.9 424.7,105.8 462.2,111.0 499.7,95.8 537.2,103.7 574.6,76.4 612.1,73.6 649.6,74.1 " clip-path="url(#plotRect401526)" stroke-opacity="25" style="box-sizing: inherit;" />
+    </g>
+    <g style="box-sizing: inherit;">
+      <polyline stroke="rgb(255,0,0)" stroke-width="2" fill="none" points="87.3,94.3 124.8,98.1 162.2,101.1 199.7,102.3 237.2,102.5 274.7,102.1 312.2,101.5 349.7,102.1 387.2,101.0 424.7,108.2 462.2,111.0 499.7,93.3 537.2,91.5 574.6,73.2 612.1,75.6 649.6,71.9 " clip-path="url(#plotRect401526)" stroke-opacity="25" style="box-sizing: inherit;" />
+    </g>
+    <g style="box-sizing: inherit;">
+      <polyline stroke="rgb(255,170,0)" stroke-width="2" fill="none" points="87.3,94.8 124.8,98.4 162.2,101.0 199.7,100.3 237.2,99.2 274.7,97.1 312.2,94.6 349.7,94.1 387.2,91.2 424.7,105.9 462.2,111.0 499.7,91.3 537.2,99.2 574.6,63.8 612.1,75.4 649.6,74.1 " clip-path="url(#plotRect401526)" stroke-opacity="25" style="box-sizing: inherit;" />
+    </g>
+    <g style="box-sizing: inherit;">
+      <polyline stroke="rgb(168,112,0)" stroke-width="2" fill="none" points="87.3,92.9 124.8,95.8 162.2,97.3 199.7,94.3 237.2,92.2 274.7,89.3 312.2,85.8 349.7,85.9 387.2,81.1 424.7,104.4 462.2,110.9 499.7,82.3 537.2,93.8 574.6,44.0 612.1,61.3 649.6,65.4 " clip-path="url(#plotRect401526)" stroke-opacity="25" style="box-sizing: inherit;" />
+    </g>
+  </g>
+  <clipPath id="plotRect401526" style="box-sizing: inherit;">
+    <rect x="68" y="43" width="602" height="69" style="box-sizing: inherit;" />
+  </clipPath>
+  <clipPath id="plotRect688553" style="box-sizing: inherit;">
+    <rect x="-1" y="-1" width="602" height="69" style="box-sizing: inherit;" />
+  </clipPath>
+  <g class="wj-chart-annotationlayer" transform="translate(68.515625, 44.03125)" style="box-sizing: inherit;" clip-path="url(#plotRect688553)" />
+</svg>
